@@ -1,0 +1,11 @@
+# Path to the dataset root directory (use absolute path to be safe)
+path: c:/Users/KARAN/OneDrive/Desktop/assignment project/dataset
+
+# Train and validation image directories relative to 'path'
+train: images/train
+val: images/val
+
+# Class IDs and names (Change these to match exactly what you annotated)
+names:
+  0: person
+  1: sports_ball
